@@ -53,4 +53,5 @@ return num+2
 }
 
 let v=fun2(5)
-console.log(v)
+// console.log(v)
+
